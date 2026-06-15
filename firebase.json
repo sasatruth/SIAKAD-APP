@@ -1,0 +1,39 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "siam-app-1b626",
+          "appId": "1:527703186183:android:109c38c96f10792aee43a2",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "siam-app-1b626",
+          "configurations": {
+            "android": "1:527703186183:android:109c38c96f10792aee43a2",
+            "ios": "1:527703186183:ios:17f4adf08eb52436ee43a2",
+            "macos": "1:527703186183:ios:17f4adf08eb52436ee43a2",
+            "web": "1:527703186183:web:8cecea8c45639b41ee43a2",
+            "windows": "1:527703186183:web:965751db731db8afee43a2"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "disallowLegacyRuntimeConfig": true,
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ]
+    }
+  ]
+}
